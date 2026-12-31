@@ -138,3 +138,9 @@ YouTube embeds use `https://www.youtube.com/embed/<video-id>` as the
   lead, blocks, alt text, anywhere. Replace with comma, period, or
   hyphen; report each swap.
 - Copy is verbatim. Formatting into blocks is your job; wording is not.
+
+- **Image captions (Dawn, Dec 30, 2026):** captions must be smaller and
+  italic so they don't read as part of the article. The `img` block
+  prints its `alt` as a caption at body size, so leave `alt` empty and
+  put the caption in a `caption` block right after it, wrapped as
+  `<em><small>...</small></em>`.
